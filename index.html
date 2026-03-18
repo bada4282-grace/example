@@ -236,6 +236,7 @@
       white-space: pre-wrap;
       scrollbar-width: thin;
       scrollbar-color: rgba(148, 163, 184, 0.6) transparent;
+      cursor: text;
     }
 
     .email-body::-webkit-scrollbar {
@@ -9836,6 +9837,14 @@
   </main>
 
   <script>
+    // 카드 안 이메일 본문을 직접 수정할 수 있도록 contenteditable 활성화
+    document.addEventListener("DOMContentLoaded", function () {
+      var bodies = document.querySelectorAll(".email-body");
+      bodies.forEach(function (el) {
+        el.setAttribute("contenteditable", "true");
+      });
+    });
+
     function copyEmail(buttonEl) {
       try {
         var targetId = buttonEl.getAttribute("data-target");
