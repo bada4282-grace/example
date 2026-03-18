@@ -1,0 +1,502 @@
+﻿■ 예제1 – 바이어 맞춤 이메일 대량 생성용 바이어 목록,,,,,,,,,,
+No,회사명,국가,담당자,직책,관심품목,이메일,최근상담일,거래등급,연간구매액(USD),비고
+1,Solaris LLC,아르헨티나,Maria Allen,Sourcing Lead,디스플레이,maria.allen@solarisllc.net,2026-03-14,신규,1623013,
+2,Zenith Pty Ltd,폴란드,Steve Miller,Purchasing Manager,전자부품,steve.mille@zenithptyl.com,2025-06-05,A,790599,웹사이트 문의
+3,Aurora Pty Ltd,독일,Steve Young,Head of Procurement,전자부품,steve.young@auroraptyl.co,2025-12-01,신규,1351156,기존 거래처 복귀
+4,Meridian Imports Ltd.,독일,James Hall,CEO,섬유/원단,james.hall@meridianim.com,2025-11-04,VIP,3921764,전시회 명함
+5,Prime Industries,스페인,Maria White,Owner,배터리,maria.white@primeindus.com,2025-01-03,A,3866361,신규 접촉
+6,Eagle LLC,일본,John Taylor,Owner,반도체 부품,john.taylo@eaglellc.co,2026-01-24,B,4332388,신규 접촉
+7,"Titan Co., Ltd",중국,James Richardson,Purchasing Manager,태양광 패널,james.richa@titancoltd.net,2025-07-17,A,171687,
+8,Eagle B.V.,독일,Carlos Mendes,Head of Procurement,포장재,carlos.mende@eaglebv.net,2025-08-03,A,4779980,연간 계약 검토 중
+9,Nexus Group,일본,Nadia Jackson,Buyer,LED 조명,nadia.jacks@nexusgroup.net,2025-07-29,A,1159077,연간 계약 검토 중
+10,Alpha Trading Co.,말레이시아,Priya Lee,Director,화학원료,priya.lee@alphatradi.net,2025-04-07,C,4298672,연간 계약 검토 중
+11,Summit Partners,멕시코,Mark Robinson,Purchasing Manager,포장재,mark.robin@summitpart.net,2025-08-04,B,33950,신규 접촉
+12,Titan Corp.,미국,Diana Walker,Director,포장재,diana.walke@titancorp.com,2026-03-14,신규,4869889,
+13,Elite International,UAE,Anna Park,GM,반도체 부품,anna.park@eliteinter.com,2026-03-02,B,3269428,
+14,Elite S.A.,멕시코,Tom Richardson,VP of Sourcing,금속 가공품,tom.richa@elitesa.com,2025-07-08,B,3831785,
+15,Prime S.A.,영국,Lisa Davis,Director,자동차 부품,lisa.davis@primesa.net,2025-06-09,B,2122945,연간 계약 검토 중
+16,Delta GmbH,캐나다,Ali Lewis,Head of Procurement,배터리,ali.lewis@deltagmbh.co,2025-11-06,A,3565439,
+17,Beta GmbH,UAE,Sarah Lee,Head of Procurement,식품가공기계,sarah.lee@betagmbh.com,2025-08-04,신규,4148802,신규 접촉
+18,Eagle Pte Ltd,일본,Yuki Hassan,CEO,배터리,yuki.hassa@eagleptelt.com,2025-10-14,신규,651932,신규 접촉
+19,Eagle Industries,남아프리카,Carlos Patel,Purchasing Manager,식품가공기계,carlos.patel@eagleindus.com,2025-07-30,C,2119300,
+20,Stellar Group,스페인,Anna Hassan,Director,스마트 가전,anna.hassa@stellargro.co,2025-07-05,A,3807773,전시회 명함
+21,Aurora GmbH,네덜란드,Frank Lewis,GM,산업용 센서,frank.lewis@auroragmbh.com,2025-01-10,C,3028692,신규 접촉
+22,Omega Pty Ltd,일본,Anna Wilson,Purchasing Manager,태양광 패널,anna.wilso@omegaptylt.net,2025-06-13,A,637604,
+23,Legacy Pte Ltd,독일,Maria Taylor,Director,반도체 부품,maria.taylo@legacyptel.co,2025-06-30,A,4000147,
+24,"Vanguard Co., Ltd",미국,Diana Allen,GM,LED 조명,diana.allen@vanguardco.net,2025-11-16,C,3210762,기존 거래처 복귀
+25,Global Imports Ltd.,일본,James Anderson,Purchasing Manager,식품가공기계,james.ander@globalimpo.co,2025-08-02,B,3288440,기존 거래처 복귀
+26,Pinnacle LLC,이탈리아,Maria Jones,Managing Director,디스플레이,maria.jones@pinnaclell.com,2025-01-16,B,765951,에이전트 소개
+27,Aurora Imports Ltd.,인도네시아,James Martin,Sourcing Lead,식품가공기계,james.marti@auroraimpo.co,2025-01-06,B,2555244,
+28,Elite GmbH,프랑스,Frank Anderson,Sourcing Lead,배터리,frank.ander@elitegmbh.net,2025-05-04,B,3425349,신규 접촉
+29,"Vanguard Co., Ltd",아르헨티나,Carlos Thomas,CEO,포장재,carlos.thoma@vanguardco.com,2025-04-23,신규,2684884,연간 계약 검토 중
+30,Zenith Group,독일,Chris Park,Purchasing Manager,식품가공기계,chris.park@zenithgrou.co,2026-02-25,A,976481,에이전트 소개
+31,Eagle Industries,태국,Peter Kim,Managing Director,배터리,peter.kim@eagleindus.net,2025-12-11,B,3825655,전시회 명함
+32,Beta Corp.,폴란드,Tom Hall,Owner,플라스틱 부품,tom.hall@betacorp.com,2025-07-01,B,4761501,
+33,Pioneer International,캐나다,Sandra Park,Owner,섬유/원단,sandra.park@pioneerint.com,2026-02-03,A,423782,
+34,Delta GmbH,멕시코,Maria Lee,Buyer,스마트 가전,maria.lee@deltagmbh.co,2025-12-17,B,1702197,에이전트 소개
+35,Aurora Trading Co.,아르헨티나,David Hassan,Managing Director,산업용 센서,david.hassa@auroratrad.net,2025-04-02,B,2314678,전시회 명함
+36,Meridian GmbH,폴란드,Ahmed Harris,Head of Procurement,섬유/원단,ahmed.harri@meridiangm.com,2025-02-14,C,3284546,
+37,Elite Pty Ltd,미국,Maria Jones,Managing Director,플라스틱 부품,maria.jones@eliteptylt.net,2025-12-01,D,2908111,에이전트 소개
+38,Elite Imports Ltd.,남아프리카,Elena Thomas,Purchasing Manager,IT장비,elena.thoma@eliteimpor.co,2025-05-05,C,766875,신규 접촉
+39,Eagle Group,UAE,Ahmed Walker,VP of Sourcing,의료기기,ahmed.walke@eaglegroup.co,2025-09-16,A,341509,에이전트 소개
+40,"Vanguard Co., Ltd",UAE,Elena Taylor,VP of Sourcing,IT장비,elena.taylo@vanguardco.net,2026-02-19,A,3628161,
+41,Horizon Pty Ltd,영국,Ali Taylor,Director,디스플레이,ali.taylo@horizonpty.net,2026-01-06,D,3722356,에이전트 소개
+42,"Global Co., Ltd",호주,Lisa Harris,Managing Director,화학원료,lisa.harri@globalcolt.net,2025-05-29,D,1408670,웹사이트 문의
+43,Eagle GmbH,UAE,Yuki Hall,Head of Procurement,금속 가공품,yuki.hall@eaglegmbh.net,2025-04-17,B,1214054,웹사이트 문의
+44,Titan International,캐나다,Yuki Kim,Managing Director,화장품,yuki.kim@titaninter.net,2025-09-15,VIP,3192758,
+45,Meridian B.V.,싱가포르,Ahmed Müller,GM,화장품,ahmed.mülle@meridianbv.co,2025-09-09,A,1428978,
+46,Pinnacle Partners,싱가포르,Raj Taylor,CEO,배터리,raj.taylo@pinnaclepa.net,2025-09-10,A,2879449,LinkedIn 발굴
+47,Eagle B.V.,인도네시아,Wei Hall,Buyer,화장품,wei.hall@eaglebv.co,2025-04-09,C,276745,신규 접촉
+48,Crest Trading Co.,독일,Chris Harris,Director,섬유/원단,chris.harri@cresttradi.com,2025-01-07,B,2731821,전시회 명함
+49,Zenith Imports Ltd.,인도네시아,Sophie Anderson,GM,화장품,sophie.ander@zenithimpo.co,2026-03-13,D,2131796,연간 계약 검토 중
+50,Swift Partners,미국,Priya Miller,Head of Procurement,디스플레이,priya.mille@swiftpartn.net,2025-11-12,A,4544611,연간 계약 검토 중
+51,Solaris Pty Ltd,캐나다,Diana Thomas,CEO,화학원료,diana.thoma@solarispty.co,2025-11-10,신규,1174757,연간 계약 검토 중
+52,"Delta Co., Ltd",브라질,Raj Lewis,Buyer,금속 가공품,raj.lewis@deltacoltd.com,2025-06-11,B,1859927,연간 계약 검토 중
+53,Summit B.V.,호주,Wei Lee,Purchasing Manager,식품가공기계,wei.lee@summitbv.com,2025-07-18,A,3677343,LinkedIn 발굴
+54,Aurora Commerce Inc.,캐나다,Ahmed Walker,VP of Sourcing,화장품,ahmed.walke@auroracomm.net,2025-04-13,신규,3029662,전시회 명함
+55,Meridian Pty Ltd,아르헨티나,Sarah Harris,Managing Director,IT장비,sarah.harri@meridianpt.net,2026-02-16,A,4073926,
+56,Crest GmbH,폴란드,James Müller,GM,배터리,james.mülle@crestgmbh.co,2025-03-17,B,1578002,
+57,Prime Commerce Inc.,베트남,Carlos Hassan,Purchasing Manager,플라스틱 부품,carlos.hassa@primecomme.co,2025-02-01,A,3906130,
+58,Horizon Partners,말레이시아,Nadia Lee,Managing Director,의료기기,nadia.lee@horizonpar.net,2025-08-09,B,3160242,
+59,Beta LLC,캐나다,Sandra Harris,Head of Procurement,전자부품,sandra.harri@betallc.com,2025-07-04,B,3429920,연간 계약 검토 중
+60,Pacific GmbH,미국,Kevin Hassan,Purchasing Manager,포장재,kevin.hassa@pacificgmb.net,2025-10-19,신규,1631786,웹사이트 문의
+61,"Vertex Co., Ltd",UAE,Lisa Garcia,Purchasing Manager,건축자재,lisa.garci@vertexcolt.net,2026-02-22,C,1147488,전시회 명함
+62,Aurora Group,아르헨티나,Wei Taylor,Director,포장재,wei.taylo@auroragrou.net,2025-04-16,A,621830,전시회 명함
+63,Pacific Trading Co.,브라질,Michael Davis,GM,산업용 센서,michael.davis@pacifictra.co,2025-04-29,B,2537072,전시회 명함
+64,Pioneer S.A.,프랑스,Carlos Jackson,Purchasing Manager,포장재,carlos.jacks@pioneersa.co,2025-09-21,C,1818608,
+65,Titan Trading Co.,중국,Nadia Smith,Purchasing Manager,섬유/원단,nadia.smith@titantradi.co,2025-05-12,C,3398492,웹사이트 문의
+66,Elite Pty Ltd,싱가포르,Anna Robinson,Purchasing Manager,식품가공기계,anna.robin@eliteptylt.com,2025-05-09,B,2889238,웹사이트 문의
+67,Vanguard GmbH,네덜란드,Ahmed Miller,Sourcing Lead,스마트 가전,ahmed.mille@vanguardgm.com,2025-10-09,신규,408440,LinkedIn 발굴
+68,Pioneer International,프랑스,Raj Hassan,Managing Director,금속 가공품,raj.hassa@pioneerint.net,2025-11-02,VIP,3633564,에이전트 소개
+69,Meridian Partners,폴란드,John Brown,Buyer,디스플레이,john.brown@meridianpa.net,2025-05-27,C,2292875,웹사이트 문의
+70,Sigma Pte Ltd,남아프리카,Raj Brown,VP of Sourcing,LED 조명,raj.brown@sigmaptelt.net,2026-01-31,B,4944113,
+71,"Vanguard Co., Ltd",터키,Sandra Hassan,VP of Sourcing,반도체 부품,sandra.hassa@vanguardco.net,2026-01-19,C,450757,기존 거래처 복귀
+72,"Global Co., Ltd",호주,Mark Garcia,Sourcing Lead,식품가공기계,mark.garci@globalcolt.net,2026-01-22,B,411127,웹사이트 문의
+73,Vertex Pte Ltd,말레이시아,Sarah Patel,CEO,금속 가공품,sarah.patel@vertexptel.com,2025-12-28,A,452783,기존 거래처 복귀
+74,Pacific Industries,독일,John Jones,Managing Director,자동차 부품,john.jones@pacificind.net,2025-03-05,B,3745013,
+75,Pinnacle S.A.,UAE,Frank Williams,GM,공구세트,frank.willi@pinnaclesa.co,2025-07-06,D,1179016,신규 접촉
+76,Apex International,중국,Mark Park,Owner,디스플레이,mark.park@apexintern.co,2025-11-16,B,2334813,신규 접촉
+77,Phoenix S.A.,사우디아라비아,Kevin Jackson,CEO,식품가공기계,kevin.jacks@phoenixsa.co,2026-01-21,B,1622287,연간 계약 검토 중
+78,Eagle Industries,터키,Yuki Thomas,VP of Sourcing,LED 조명,yuki.thoma@eagleindus.com,2025-05-19,B,3596777,
+79,Pacific Industries,이탈리아,Kevin Müller,Purchasing Manager,스마트 가전,kevin.mülle@pacificind.net,2025-12-13,A,4649007,연간 계약 검토 중
+80,Zenith International,브라질,Sandra Johnson,Buyer,반도체 부품,sandra.johns@zenithinte.com,2025-09-11,A,653664,
+81,Prime S.A.,아르헨티나,Maria Walker,Sourcing Lead,공구세트,maria.walke@primesa.com,2026-01-18,B,3302610,
+82,Delta LLC,폴란드,Robert Park,Owner,화학원료,robert.park@deltallc.net,2026-01-24,A,3617409,전시회 명함
+83,Pinnacle B.V.,인도,Lisa Lee,Managing Director,스마트 가전,lisa.lee@pinnaclebv.com,2025-08-10,신규,4794460,에이전트 소개
+84,Pinnacle Corp.,아르헨티나,Paul Jackson,Purchasing Manager,태양광 패널,paul.jacks@pinnacleco.com,2025-04-20,신규,715424,신규 접촉
+85,Crest Pte Ltd,인도,Peter Lewis,Director,섬유/원단,peter.lewis@crestptelt.net,2025-07-03,B,3103539,
+86,Pinnacle S.A.,폴란드,Elena Harris,Owner,전자부품,elena.harri@pinnaclesa.co,2025-09-29,B,3874296,전시회 명함
+87,Eagle Pte Ltd,스페인,Sophie Smith,Purchasing Manager,의료기기,sophie.smith@eagleptelt.com,2026-03-01,B,232310,전시회 명함
+88,Titan Partners,캐나다,Frank Smith,GM,의료기기,frank.smith@titanpartn.co,2026-02-13,C,4564558,
+89,Titan Commerce Inc.,프랑스,Paul White,Sourcing Lead,태양광 패널,paul.white@titancomme.com,2026-02-20,VIP,1885896,웹사이트 문의
+90,Premier S.A.,베트남,Anna Taylor,Head of Procurement,스마트 가전,anna.taylo@premiersa.com,2025-10-25,D,2592507,웹사이트 문의
+91,Global Corp.,남아프리카,Tom Garcia,Buyer,스마트 가전,tom.garci@globalcorp.com,2025-01-14,A,847464,LinkedIn 발굴
+92,Apex International,아르헨티나,Sophie Harris,Buyer,전자부품,sophie.harri@apexintern.co,2025-07-21,B,2863785,전시회 명함
+93,Zenith International,이탈리아,Frank Park,Purchasing Manager,금속 가공품,frank.park@zenithinte.co,2025-01-24,C,2959011,
+94,Prime Imports Ltd.,말레이시아,Steve Smith,VP of Sourcing,디스플레이,steve.smith@primeimpor.co,2025-07-05,VIP,952134,LinkedIn 발굴
+95,Eagle Commerce Inc.,호주,Raj Williams,Director,포장재,raj.willi@eaglecomme.co,2025-12-17,A,2721733,연간 계약 검토 중
+96,Meridian Corp.,UAE,Fatima Williams,Sourcing Lead,태양광 패널,fatima.willi@meridianco.com,2026-01-10,A,2575937,
+97,Premier B.V.,독일,Nadia Patel,VP of Sourcing,플라스틱 부품,nadia.patel@premierbv.net,2025-09-04,VIP,2651864,
+98,Legacy Industries,네덜란드,Carlos Hassan,GM,배터리,carlos.hassa@legacyindu.com,2025-11-01,D,1908706,에이전트 소개
+99,Nexus Partners,프랑스,Ali Young,Managing Director,화학원료,ali.young@nexuspartn.net,2025-09-03,B,4096462,LinkedIn 발굴
+100,Sigma GmbH,아르헨티나,Raj Garcia,Sourcing Lead,섬유/원단,raj.garci@sigmagmbh.com,2025-07-24,VIP,1853851,
+101,Pioneer GmbH,스페인,Steve Walker,VP of Sourcing,섬유/원단,steve.walke@pioneergmb.net,2025-01-06,C,3146875,에이전트 소개
+102,Aurora Partners,폴란드,Steve Martin,Head of Procurement,건축자재,steve.marti@aurorapart.com,2026-01-31,B,1244158,신규 접촉
+103,Vertex GmbH,영국,Raj Allen,GM,식품가공기계,raj.allen@vertexgmbh.co,2025-09-22,D,474103,
+104,Premier Trading Co.,캐나다,Lisa Robinson,Director,스마트 가전,lisa.robin@premiertra.com,2025-06-30,B,4458748,
+105,Aurora International,일본,Wei Davis,GM,화학원료,wei.davis@aurorainte.co,2026-03-15,D,2576732,
+106,Vanguard Industries,터키,Steve Mendes,Sourcing Lead,IT장비,steve.mende@vanguardin.com,2025-01-20,D,3495749,웹사이트 문의
+107,Prime Corp.,인도,Peter Hassan,Head of Procurement,스마트 가전,peter.hassa@primecorp.net,2025-10-12,B,3949378,
+108,Sigma Commerce Inc.,중국,Robert Richardson,Head of Procurement,전자부품,robert.richa@sigmacomme.co,2026-01-18,A,3765538,
+109,Aurora Pte Ltd,인도네시아,Diana Smith,Owner,플라스틱 부품,diana.smith@auroraptel.com,2025-02-28,C,117838,연간 계약 검토 중
+110,Summit Corp.,멕시코,Wei Anderson,Managing Director,태양광 패널,wei.ander@summitcorp.net,2025-06-22,C,4690571,
+111,Elite Partners,남아프리카,David Mendes,Buyer,태양광 패널,david.mende@elitepartn.com,2025-05-21,신규,3971127,전시회 명함
+112,Pioneer Imports Ltd.,중국,Maria Hall,GM,화장품,maria.hall@pioneerimp.com,2025-03-09,A,1538864,연간 계약 검토 중
+113,Prime International,네덜란드,Fatima Müller,Purchasing Manager,화장품,fatima.mülle@primeinter.co,2025-04-27,VIP,1347730,
+114,Crest Imports Ltd.,인도,John Williams,Managing Director,자동차 부품,john.willi@crestimpor.net,2025-11-28,B,1271292,LinkedIn 발굴
+115,Eagle Partners,폴란드,Peter Garcia,Head of Procurement,금속 가공품,peter.garci@eaglepartn.com,2025-12-25,B,2085639,기존 거래처 복귀
+116,Nexus Group,캐나다,Yuki Wilson,Owner,전자부품,yuki.wilso@nexusgroup.net,2025-02-24,D,3197642,연간 계약 검토 중
+117,Vertex Corp.,중국,Yuki Garcia,Director,식품가공기계,yuki.garci@vertexcorp.co,2026-01-28,D,2533876,웹사이트 문의
+118,Omega GmbH,스페인,Sophie Johnson,GM,IT장비,sophie.johns@omegagmbh.com,2025-09-22,B,4789438,
+119,"Elite Co., Ltd",일본,Sandra Jackson,CEO,배터리,sandra.jacks@elitecoltd.com,2025-10-23,C,2828255,전시회 명함
+120,Noble Group,UAE,Tom Patel,Purchasing Manager,전자부품,tom.patel@noblegroup.net,2026-01-09,A,2031777,기존 거래처 복귀
+121,Solaris Imports Ltd.,이탈리아,Ahmed Taylor,Director,반도체 부품,ahmed.taylo@solarisimp.net,2025-11-04,A,1058887,
+122,Swift Group,호주,Michael Jackson,Buyer,건축자재,michael.jacks@swiftgroup.co,2025-04-06,신규,4625755,
+123,Pioneer Commerce Inc.,터키,Maria Müller,Owner,포장재,maria.mülle@pioneercom.com,2025-11-11,신규,167146,
+124,Pinnacle Trading Co.,영국,Carlos Williams,Head of Procurement,화장품,carlos.willi@pinnacletr.co,2025-10-19,C,1487003,전시회 명함
+125,Nexus Industries,네덜란드,Yuki Park,VP of Sourcing,산업용 센서,yuki.park@nexusindus.net,2026-01-05,A,3412100,에이전트 소개
+126,Zenith Group,태국,Kevin Lee,GM,공구세트,kevin.lee@zenithgrou.co,2026-01-20,B,4105095,에이전트 소개
+127,Noble Pte Ltd,태국,Paul Young,Purchasing Manager,플라스틱 부품,paul.young@nobleptelt.net,2025-02-28,D,2801297,웹사이트 문의
+128,Vanguard B.V.,미국,Yuki Williams,VP of Sourcing,태양광 패널,yuki.willi@vanguardbv.net,2026-01-07,신규,3664117,LinkedIn 발굴
+129,"Crest Co., Ltd",베트남,Kevin Garcia,Purchasing Manager,섬유/원단,kevin.garci@crestcoltd.co,2025-03-05,C,2062953,웹사이트 문의
+130,Beta International,사우디아라비아,Diana Smith,Managing Director,섬유/원단,diana.smith@betaintern.com,2025-10-07,B,3347916,연간 계약 검토 중
+131,Eagle Pte Ltd,터키,Wei Richardson,Managing Director,공구세트,wei.richa@eagleptelt.net,2025-10-16,A,1890419,LinkedIn 발굴
+132,Swift Imports Ltd.,중국,Lisa Lee,Director,화장품,lisa.lee@swiftimpor.co,2025-10-03,신규,3831599,
+133,Phoenix Corp.,미국,Michael Martin,Director,스마트 가전,michael.marti@phoenixcor.net,2025-08-14,C,4479802,LinkedIn 발굴
+134,Aurora S.A.,호주,Chris Johnson,Owner,LED 조명,chris.johns@aurorasa.com,2025-08-21,B,2612419,전시회 명함
+135,"Eagle Co., Ltd",아르헨티나,Peter Park,CEO,IT장비,peter.park@eaglecoltd.net,2025-06-01,VIP,1670011,전시회 명함
+136,Legacy B.V.,인도네시아,Paul Allen,Director,화학원료,paul.allen@legacybv.com,2025-04-14,D,2011532,연간 계약 검토 중
+137,Delta Imports Ltd.,베트남,Wei Müller,Buyer,식품가공기계,wei.mülle@deltaimpor.co,2025-08-04,A,2839632,에이전트 소개
+138,Premier Industries,베트남,John Richardson,CEO,식품가공기계,john.richa@premierind.com,2025-04-03,B,4236283,신규 접촉
+139,"Legacy Co., Ltd",터키,Steve Kim,Purchasing Manager,플라스틱 부품,steve.kim@legacycolt.co,2025-09-22,B,2554417,
+140,Nexus Commerce Inc.,멕시코,Frank Martin,Purchasing Manager,전자부품,frank.marti@nexuscomme.co,2025-02-09,C,4461684,
+141,Beta Trading Co.,폴란드,Yuki Patel,Owner,화학원료,yuki.patel@betatradin.co,2025-05-09,C,4799449,
+142,Crest Industries,호주,Ali Brown,Owner,화학원료,ali.brown@crestindus.com,2025-01-15,A,1294773,
+143,"Eagle Co., Ltd",네덜란드,Kevin Jones,VP of Sourcing,배터리,kevin.jones@eaglecoltd.net,2025-01-31,A,567097,웹사이트 문의
+144,Eagle Group,인도,Nadia Thomas,Sourcing Lead,산업용 센서,nadia.thoma@eaglegroup.co,2025-09-22,B,4271526,웹사이트 문의
+145,Premier S.A.,아르헨티나,Mark Taylor,Purchasing Manager,금속 가공품,mark.taylo@premiersa.com,2025-08-12,B,3724622,웹사이트 문의
+146,Vertex Pte Ltd,남아프리카,Nadia Kim,Owner,배터리,nadia.kim@vertexptel.com,2025-10-06,B,4896152,기존 거래처 복귀
+147,Beta Industries,폴란드,Peter Kim,VP of Sourcing,플라스틱 부품,peter.kim@betaindust.co,2025-08-18,A,2756757,
+148,Omega International,태국,Kevin Wilson,Sourcing Lead,식품가공기계,kevin.wilso@omegainter.co,2026-03-15,VIP,638474,
+149,Titan Pty Ltd,이탈리아,Raj Hassan,CEO,금속 가공품,raj.hassa@titanptylt.co,2025-03-16,VIP,2638936,LinkedIn 발굴
+150,Horizon LLC,폴란드,Anna Harris,Managing Director,식품가공기계,anna.harri@horizonllc.co,2026-01-27,신규,4210420,
+151,Meridian Commerce Inc.,싱가포르,Sandra Hall,CEO,건축자재,sandra.hall@meridianco.net,2025-09-12,신규,3842917,
+152,Pinnacle Group,사우디아라비아,Elena Williams,VP of Sourcing,자동차 부품,elena.willi@pinnaclegr.com,2025-09-08,신규,1158609,
+153,Meridian Pte Ltd,독일,Mark Jones,CEO,공구세트,mark.jones@meridianpt.com,2025-09-27,A,796927,LinkedIn 발굴
+154,Zenith Partners,일본,Ahmed Brown,GM,섬유/원단,ahmed.brown@zenithpart.com,2025-06-01,B,1026942,웹사이트 문의
+155,Vanguard International,일본,Diana Martin,Buyer,태양광 패널,diana.marti@vanguardin.com,2025-06-22,신규,1861438,
+156,Titan Pty Ltd,독일,Ali Smith,Buyer,플라스틱 부품,ali.smith@titanptylt.co,2025-12-22,신규,1517128,에이전트 소개
+157,Eagle LLC,캐나다,Diana Smith,Head of Procurement,산업용 센서,diana.smith@eaglellc.net,2025-04-21,C,2944303,연간 계약 검토 중
+158,"Solaris Co., Ltd",프랑스,Ali Walker,CEO,포장재,ali.walke@solariscol.net,2025-04-20,신규,3953446,신규 접촉
+159,Zenith Pty Ltd,터키,Peter Jones,Sourcing Lead,IT장비,peter.jones@zenithptyl.com,2025-10-04,C,3546321,
+160,Nexus Group,UAE,Anna Harris,VP of Sourcing,디스플레이,anna.harri@nexusgroup.co,2025-04-04,B,4326058,LinkedIn 발굴
+161,Delta Pte Ltd,캐나다,Lisa Patel,Purchasing Manager,의료기기,lisa.patel@deltaptelt.net,2025-01-30,A,3047699,
+162,Phoenix LLC,중국,Nadia Martin,Buyer,포장재,nadia.marti@phoenixllc.com,2025-08-19,A,3229183,전시회 명함
+163,Swift GmbH,터키,David Robinson,Owner,포장재,david.robin@swiftgmbh.com,2025-11-08,B,4127216,
+164,Meridian S.A.,영국,Carlos Park,CEO,태양광 패널,carlos.park@meridiansa.com,2025-07-30,C,4044980,웹사이트 문의
+165,Meridian Pte Ltd,이탈리아,Priya Park,Buyer,전자부품,priya.park@meridianpt.net,2025-12-08,C,1264729,연간 계약 검토 중
+166,Solaris Pte Ltd,말레이시아,Paul Kim,Director,포장재,paul.kim@solarispte.net,2025-09-22,B,1926195,
+167,Legacy S.A.,캐나다,Michael Johnson,VP of Sourcing,LED 조명,michael.johns@legacysa.com,2026-01-18,C,4777436,
+168,Phoenix Corp.,터키,Steve Robinson,Purchasing Manager,IT장비,steve.robin@phoenixcor.co,2025-10-13,B,1054267,전시회 명함
+169,Delta Corp.,일본,Sophie Walker,Purchasing Manager,포장재,sophie.walke@deltacorp.net,2025-09-10,VIP,4139678,LinkedIn 발굴
+170,Stellar International,사우디아라비아,Raj Garcia,CEO,건축자재,raj.garci@stellarint.net,2025-07-26,B,4016452,
+171,Aurora Industries,스페인,Robert Jackson,Buyer,공구세트,robert.jacks@auroraindu.com,2026-02-16,A,4042325,기존 거래처 복귀
+172,Noble GmbH,베트남,David Harris,VP of Sourcing,포장재,david.harri@noblegmbh.co,2025-03-03,B,557964,LinkedIn 발굴
+173,Pioneer International,네덜란드,David Müller,Sourcing Lead,반도체 부품,david.mülle@pioneerint.net,2025-05-10,A,227352,
+174,Swift Group,네덜란드,Robert Garcia,Owner,건축자재,robert.garci@swiftgroup.net,2025-11-25,C,3254684,기존 거래처 복귀
+175,Legacy Trading Co.,네덜란드,Elena Young,CEO,스마트 가전,elena.young@legacytrad.co,2025-11-18,VIP,4583837,LinkedIn 발굴
+176,Global Corp.,일본,Kevin Williams,Sourcing Lead,포장재,kevin.willi@globalcorp.net,2025-07-17,VIP,1169584,웹사이트 문의
+177,Zenith Group,인도네시아,David Brown,Director,금속 가공품,david.brown@zenithgrou.com,2025-04-09,B,1946763,신규 접촉
+178,Apex GmbH,미국,Frank Martin,Head of Procurement,LED 조명,frank.marti@apexgmbh.co,2025-05-03,D,4170714,웹사이트 문의
+179,Prime GmbH,사우디아라비아,Tom Anderson,Owner,의료기기,tom.ander@primegmbh.net,2025-02-23,VIP,2658632,연간 계약 검토 중
+180,Sigma Commerce Inc.,캐나다,Priya Smith,Director,반도체 부품,priya.smith@sigmacomme.com,2025-11-15,C,4759627,신규 접촉
+181,Stellar Group,남아프리카,Robert Williams,Managing Director,배터리,robert.willi@stellargro.co,2025-05-02,B,3068532,전시회 명함
+182,Eagle GmbH,남아프리카,Priya Hassan,Purchasing Manager,스마트 가전,priya.hassa@eaglegmbh.com,2026-02-23,A,2631923,
+183,"Meridian Co., Ltd",터키,Diana Jones,VP of Sourcing,건축자재,diana.jones@meridianco.net,2025-11-15,C,4073068,
+184,Pioneer GmbH,남아프리카,Robert Kim,Head of Procurement,식품가공기계,robert.kim@pioneergmb.co,2026-01-02,B,3114619,전시회 명함
+185,"Noble Co., Ltd",캐나다,Ali Garcia,Director,플라스틱 부품,ali.garci@noblecoltd.co,2025-08-04,A,2286026,
+186,Pioneer S.A.,터키,Chris Mendes,CEO,건축자재,chris.mende@pioneersa.net,2025-01-08,C,4941753,
+187,Nexus Partners,UAE,David Harris,Head of Procurement,포장재,david.harri@nexuspartn.co,2025-12-14,A,438534,
+188,Noble Trading Co.,캐나다,Priya Lee,Buyer,화학원료,priya.lee@nobletradi.net,2026-02-15,A,3423823,전시회 명함
+189,Prime GmbH,인도네시아,Wei Wilson,Buyer,스마트 가전,wei.wilso@primegmbh.com,2025-06-08,C,2410127,연간 계약 검토 중
+190,Omega Partners,아르헨티나,Fatima Lewis,GM,포장재,fatima.lewis@omegapartn.com,2025-12-12,B,4609745,신규 접촉
+191,Summit International,프랑스,Steve Allen,Managing Director,식품가공기계,steve.allen@summitinte.com,2025-09-07,C,1039734,
+192,Alpha Corp.,네덜란드,Elena Young,Director,식품가공기계,elena.young@alphacorp.co,2025-11-17,C,2328596,전시회 명함
+193,Zenith Industries,브라질,Sophie Richardson,Owner,화학원료,sophie.richa@zenithindu.co,2025-01-27,A,570032,
+194,Stellar Pty Ltd,일본,Wei Robinson,Director,반도체 부품,wei.robin@stellarpty.com,2025-09-05,A,1726216,LinkedIn 발굴
+195,Vanguard Group,이탈리아,Peter Müller,Managing Director,산업용 센서,peter.mülle@vanguardgr.net,2025-04-21,D,2147573,신규 접촉
+196,Noble Industries,말레이시아,Carlos Brown,VP of Sourcing,건축자재,carlos.brown@nobleindus.co,2026-03-15,VIP,1446387,웹사이트 문의
+197,Global Corp.,브라질,Sarah Jackson,Managing Director,태양광 패널,sarah.jacks@globalcorp.com,2025-02-02,D,3937751,
+198,Global Group,미국,Wei Mendes,Owner,섬유/원단,wei.mende@globalgrou.co,2026-02-10,C,3379325,신규 접촉
+199,Prime Pty Ltd,아르헨티나,Steve Taylor,Sourcing Lead,포장재,steve.taylo@primeptylt.com,2026-03-07,C,2131274,기존 거래처 복귀
+200,Titan Commerce Inc.,호주,James Wilson,Head of Procurement,의료기기,james.wilso@titancomme.net,2025-09-17,B,3089170,에이전트 소개
+201,Nexus Imports Ltd.,멕시코,Robert Brown,GM,화장품,robert.brown@nexusimpor.net,2025-05-16,B,1821905,
+202,Phoenix Commerce Inc.,이탈리아,Carlos Müller,CEO,건축자재,carlos.mülle@phoenixcom.net,2025-06-27,A,1335375,
+203,Premier Partners,미국,Robert Johnson,Head of Procurement,디스플레이,robert.johns@premierpar.com,2025-01-27,C,824720,전시회 명함
+204,Crest Industries,미국,Ahmed Hall,Buyer,스마트 가전,ahmed.hall@crestindus.com,2026-01-22,신규,938976,기존 거래처 복귀
+205,Zenith Industries,인도네시아,Elena Williams,Director,식품가공기계,elena.willi@zenithindu.net,2025-02-05,C,2733023,
+206,Meridian Trading Co.,영국,Nadia Johnson,Head of Procurement,산업용 센서,nadia.johns@meridiantr.co,2025-04-19,신규,2920618,에이전트 소개
+207,Delta Partners,스페인,Diana Harris,Purchasing Manager,화장품,diana.harri@deltapartn.co,2026-03-05,C,3688936,에이전트 소개
+208,Pioneer GmbH,호주,John Hall,GM,화학원료,john.hall@pioneergmb.net,2025-10-21,VIP,4352078,
+209,Pinnacle International,베트남,Yuki Thomas,VP of Sourcing,금속 가공품,yuki.thoma@pinnaclein.co,2025-01-28,B,1304474,웹사이트 문의
+210,Nexus Pte Ltd,폴란드,Maria Garcia,CEO,배터리,maria.garci@nexusptelt.net,2025-10-10,C,470112,
+211,Zenith Imports Ltd.,호주,Nadia Young,Director,화장품,nadia.young@zenithimpo.com,2026-02-13,A,4321631,신규 접촉
+212,Premier LLC,독일,David Richardson,Buyer,식품가공기계,david.richa@premierllc.co,2025-09-23,B,3838978,연간 계약 검토 중
+213,Noble Partners,캐나다,Ahmed Wilson,Owner,섬유/원단,ahmed.wilso@noblepartn.net,2025-02-07,A,4685648,에이전트 소개
+214,Zenith B.V.,호주,Steve Robinson,Sourcing Lead,산업용 센서,steve.robin@zenithbv.com,2026-01-30,D,581322,
+215,Premier Imports Ltd.,인도,Steve Johnson,Buyer,섬유/원단,steve.johns@premierimp.com,2026-03-03,B,1014866,LinkedIn 발굴
+216,Pioneer Trading Co.,터키,Ali Anderson,Sourcing Lead,배터리,ali.ander@pioneertra.co,2025-02-06,A,1764241,웹사이트 문의
+217,Swift Pte Ltd,캐나다,Sandra Garcia,Head of Procurement,포장재,sandra.garci@swiftptelt.co,2025-01-08,B,2675184,신규 접촉
+218,Elite Pte Ltd,캐나다,Frank Anderson,Director,건축자재,frank.ander@eliteptelt.com,2025-12-22,신규,3942964,
+219,Pacific Corp.,브라질,Chris Kim,GM,의료기기,chris.kim@pacificcor.co,2025-06-07,B,97449,
+220,Phoenix Pte Ltd,브라질,Priya Mendes,Head of Procurement,IT장비,priya.mende@phoenixpte.net,2025-03-16,A,2259960,LinkedIn 발굴
+221,Omega Partners,UAE,Robert Hall,Director,디스플레이,robert.hall@omegapartn.net,2025-03-05,A,2935420,웹사이트 문의
+222,Apex International,네덜란드,Priya Williams,Owner,화장품,priya.willi@apexintern.com,2025-05-27,A,3846219,연간 계약 검토 중
+223,Pioneer Industries,남아프리카,Raj Davis,GM,섬유/원단,raj.davis@pioneerind.net,2025-08-18,A,3109116,LinkedIn 발굴
+224,Titan International,터키,Elena Brown,Owner,LED 조명,elena.brown@titaninter.net,2025-12-11,신규,2082849,
+225,Summit S.A.,UAE,John Johnson,Head of Procurement,식품가공기계,john.johns@summitsa.net,2025-06-24,A,4985222,
+226,Pacific International,캐나다,Ahmed Jackson,Buyer,LED 조명,ahmed.jacks@pacificint.com,2025-07-11,VIP,4981167,전시회 명함
+227,Noble Trading Co.,터키,Wei Hall,Director,배터리,wei.hall@nobletradi.co,2025-02-07,B,1459545,에이전트 소개
+228,Zenith Pty Ltd,멕시코,Yuki Garcia,VP of Sourcing,섬유/원단,yuki.garci@zenithptyl.co,2025-01-11,C,3665367,연간 계약 검토 중
+229,Aurora Imports Ltd.,독일,Sandra Taylor,Sourcing Lead,포장재,sandra.taylo@auroraimpo.com,2026-02-09,B,4374096,기존 거래처 복귀
+230,Legacy LLC,영국,Carlos Davis,Head of Procurement,화장품,carlos.davis@legacyllc.co,2026-01-15,A,60256,
+231,"Omega Co., Ltd",남아프리카,Sandra Harris,Sourcing Lead,화장품,sandra.harri@omegacoltd.net,2025-08-10,C,1336968,
+232,Legacy LLC,미국,Robert Allen,Buyer,공구세트,robert.allen@legacyllc.com,2025-10-02,D,4506735,
+233,Pacific Corp.,스페인,Nadia Walker,Purchasing Manager,스마트 가전,nadia.walke@pacificcor.co,2025-10-18,B,1118158,
+234,Stellar Corp.,브라질,Yuki Miller,CEO,플라스틱 부품,yuki.mille@stellarcor.com,2025-07-31,C,485493,연간 계약 검토 중
+235,Premier GmbH,중국,Lisa Jones,Director,화장품,lisa.jones@premiergmb.net,2026-02-19,D,1328934,
+236,Premier Partners,폴란드,Lisa Miller,Purchasing Manager,공구세트,lisa.mille@premierpar.co,2026-02-26,VIP,1950015,
+237,Pacific Pte Ltd,남아프리카,Steve Hall,Head of Procurement,건축자재,steve.hall@pacificpte.co,2025-05-31,D,269391,LinkedIn 발굴
+238,Stellar B.V.,이탈리아,Sarah Davis,VP of Sourcing,포장재,sarah.davis@stellarbv.co,2025-08-02,B,687260,연간 계약 검토 중
+239,Pacific Pty Ltd,태국,David Taylor,Sourcing Lead,IT장비,david.taylo@pacificpty.net,2025-12-01,D,1186654,기존 거래처 복귀
+240,Swift Imports Ltd.,싱가포르,Yuki Patel,Owner,식품가공기계,yuki.patel@swiftimpor.co,2026-01-14,신규,2196622,연간 계약 검토 중
+241,"Vanguard Co., Ltd",인도네시아,Robert Richardson,Buyer,공구세트,robert.richa@vanguardco.net,2025-06-20,C,1009782,
+242,Meridian Trading Co.,프랑스,Michael Hall,Head of Procurement,화학원료,michael.hall@meridiantr.co,2025-06-15,C,1897886,
+243,Beta Group,브라질,Priya Johnson,CEO,디스플레이,priya.johns@betagroup.net,2026-01-19,D,4118645,
+244,Titan Imports Ltd.,미국,Robert Williams,GM,의료기기,robert.willi@titanimpor.co,2025-05-07,B,3124508,신규 접촉
+245,Crest S.A.,독일,Carlos Anderson,Director,배터리,carlos.ander@crestsa.net,2025-03-02,D,2921357,
+246,Elite Corp.,네덜란드,Diana Richardson,Head of Procurement,의료기기,diana.richa@elitecorp.net,2025-07-25,A,2427223,기존 거래처 복귀
+247,Global Partners,호주,Frank Lee,Buyer,산업용 센서,frank.lee@globalpart.net,2025-06-12,A,1337768,신규 접촉
+248,"Beta Co., Ltd",인도네시아,Sandra Brown,Head of Procurement,금속 가공품,sandra.brown@betacoltd.com,2025-02-12,D,1191862,전시회 명함
+249,Alpha S.A.,터키,Sandra Harris,GM,화학원료,sandra.harri@alphasa.com,2025-01-03,C,3539332,전시회 명함
+250,Eagle B.V.,일본,Frank Thomas,Purchasing Manager,전자부품,frank.thoma@eaglebv.com,2025-12-17,A,3199528,에이전트 소개
+251,Vertex Imports Ltd.,말레이시아,Frank Williams,Purchasing Manager,화장품,frank.willi@verteximpo.net,2026-03-04,B,4627946,
+252,Pioneer Corp.,사우디아라비아,Priya Lee,Managing Director,화장품,priya.lee@pioneercor.co,2025-04-19,A,3509760,전시회 명함
+253,Prime Imports Ltd.,영국,Ahmed Park,Sourcing Lead,공구세트,ahmed.park@primeimpor.net,2025-01-17,C,3196924,연간 계약 검토 중
+254,Eagle International,인도네시아,Frank Harris,Head of Procurement,디스플레이,frank.harri@eagleinter.net,2026-02-03,C,912689,웹사이트 문의
+255,"Premier Co., Ltd",네덜란드,Mark Allen,CEO,LED 조명,mark.allen@premiercol.net,2025-06-27,A,2963908,LinkedIn 발굴
+256,Meridian Pty Ltd,싱가포르,Lisa Walker,GM,플라스틱 부품,lisa.walke@meridianpt.net,2026-03-08,C,3035339,기존 거래처 복귀
+257,Aurora Partners,인도,Chris Davis,Sourcing Lead,섬유/원단,chris.davis@aurorapart.com,2025-11-20,B,2973413,LinkedIn 발굴
+258,Nexus B.V.,일본,Lisa Müller,Head of Procurement,섬유/원단,lisa.mülle@nexusbv.net,2026-01-02,B,3660006,기존 거래처 복귀
+259,Premier Partners,스페인,Tom Taylor,Head of Procurement,배터리,tom.taylo@premierpar.net,2025-03-02,B,1592158,기존 거래처 복귀
+260,Stellar GmbH,영국,Sarah Jackson,Buyer,플라스틱 부품,sarah.jacks@stellargmb.com,2025-03-23,D,4142273,전시회 명함
+261,"Pinnacle Co., Ltd",브라질,Peter Park,Purchasing Manager,섬유/원단,peter.park@pinnacleco.net,2026-02-06,A,1862816,연간 계약 검토 중
+262,Phoenix S.A.,브라질,Diana Taylor,Director,IT장비,diana.taylo@phoenixsa.com,2025-10-26,A,3122857,전시회 명함
+263,Vertex Pte Ltd,베트남,Robert Lee,Owner,화장품,robert.lee@vertexptel.co,2025-05-08,B,200550,
+264,Nexus Pty Ltd,베트남,Ahmed Young,Owner,화학원료,ahmed.young@nexusptylt.net,2025-03-09,B,4097377,
+265,"Stellar Co., Ltd",UAE,David Wilson,Director,포장재,david.wilso@stellarcol.co,2025-03-23,D,1128090,기존 거래처 복귀
+266,Vertex Pte Ltd,프랑스,Tom Taylor,GM,식품가공기계,tom.taylo@vertexptel.co,2025-06-06,VIP,3612947,전시회 명함
+267,Solaris Industries,인도네시아,Sandra Walker,Buyer,의료기기,sandra.walke@solarisind.net,2026-01-09,B,4271661,신규 접촉
+268,Legacy B.V.,호주,Lisa Lewis,Managing Director,화장품,lisa.lewis@legacybv.com,2025-10-22,A,2566118,
+269,Titan Imports Ltd.,캐나다,Sarah Patel,Owner,의료기기,sarah.patel@titanimpor.net,2025-03-14,VIP,599406,
+270,Titan Commerce Inc.,터키,James Williams,Managing Director,스마트 가전,james.willi@titancomme.co,2025-08-12,D,1578290,
+271,Legacy S.A.,인도네시아,Yuki Harris,Purchasing Manager,공구세트,yuki.harri@legacysa.com,2025-03-13,C,1648148,
+272,Alpha GmbH,이탈리아,Priya Davis,Director,태양광 패널,priya.davis@alphagmbh.com,2025-05-12,B,1870566,신규 접촉
+273,Noble B.V.,영국,Chris Taylor,VP of Sourcing,금속 가공품,chris.taylo@noblebv.net,2025-09-08,신규,4823390,기존 거래처 복귀
+274,Horizon B.V.,프랑스,Wei Anderson,Managing Director,건축자재,wei.ander@horizonbv.com,2025-01-17,A,967320,신규 접촉
+275,Alpha Partners,독일,Diana Brown,Director,금속 가공품,diana.brown@alphapartn.com,2025-09-24,신규,726707,
+276,Vertex Industries,싱가포르,Robert Richardson,Head of Procurement,의료기기,robert.richa@vertexindu.com,2025-06-21,B,2938651,LinkedIn 발굴
+277,Crest Industries,UAE,James Young,GM,의료기기,james.young@crestindus.com,2025-09-27,B,4401662,전시회 명함
+278,Apex B.V.,태국,Maria Thomas,CEO,자동차 부품,maria.thoma@apexbv.com,2025-04-19,B,3816249,에이전트 소개
+279,Eagle Group,프랑스,Sophie Walker,GM,식품가공기계,sophie.walke@eaglegroup.com,2025-11-01,D,4847249,신규 접촉
+280,Alpha Commerce Inc.,베트남,Lisa Young,Purchasing Manager,태양광 패널,lisa.young@alphacomme.com,2025-09-18,B,1744444,
+281,Solaris Imports Ltd.,일본,Steve Martin,Managing Director,섬유/원단,steve.marti@solarisimp.co,2025-08-15,B,406820,LinkedIn 발굴
+282,Legacy Pty Ltd,브라질,Ahmed Park,Purchasing Manager,포장재,ahmed.park@legacyptyl.com,2025-03-11,C,1980434,전시회 명함
+283,Pioneer B.V.,베트남,Steve Mendes,GM,스마트 가전,steve.mende@pioneerbv.co,2025-09-01,VIP,466438,에이전트 소개
+284,Global Partners,프랑스,Anna Smith,Purchasing Manager,IT장비,anna.smith@globalpart.com,2025-03-23,C,1926770,전시회 명함
+285,Eagle Commerce Inc.,영국,Elena Park,Buyer,산업용 센서,elena.park@eaglecomme.co,2025-04-09,B,1168320,연간 계약 검토 중
+286,Phoenix B.V.,터키,Wei Allen,Buyer,의료기기,wei.allen@phoenixbv.net,2026-01-08,A,2320124,
+287,Premier Pte Ltd,브라질,Diana Richardson,VP of Sourcing,화장품,diana.richa@premierpte.co,2025-06-07,B,1563783,기존 거래처 복귀
+288,Meridian GmbH,이탈리아,Sarah Kim,Sourcing Lead,디스플레이,sarah.kim@meridiangm.co,2025-05-15,A,713542,연간 계약 검토 중
+289,Eagle Corp.,아르헨티나,James Richardson,Managing Director,건축자재,james.richa@eaglecorp.co,2025-03-24,B,4798391,
+290,Vertex B.V.,폴란드,Michael Davis,Buyer,금속 가공품,michael.davis@vertexbv.net,2026-03-10,C,3931087,
+291,Zenith Pty Ltd,미국,Carlos Park,GM,포장재,carlos.park@zenithptyl.net,2025-10-06,VIP,2393578,
+292,Pioneer Pte Ltd,캐나다,Anna Hassan,VP of Sourcing,섬유/원단,anna.hassa@pioneerpte.com,2025-08-06,C,559677,에이전트 소개
+293,Horizon Trading Co.,프랑스,James Hassan,VP of Sourcing,반도체 부품,james.hassa@horizontra.net,2025-05-14,신규,4743770,전시회 명함
+294,Nexus S.A.,남아프리카,Priya Davis,Director,의료기기,priya.davis@nexussa.net,2025-03-15,신규,4903543,기존 거래처 복귀
+295,Solaris S.A.,말레이시아,John Williams,Buyer,배터리,john.willi@solarissa.net,2025-04-30,신규,1394127,에이전트 소개
+296,Eagle Corp.,아르헨티나,Yuki Taylor,Buyer,섬유/원단,yuki.taylo@eaglecorp.com,2025-10-12,신규,3416204,
+297,Stellar Pty Ltd,중국,Priya Garcia,VP of Sourcing,의료기기,priya.garci@stellarpty.co,2025-09-03,D,970156,에이전트 소개
+298,Vertex GmbH,멕시코,Mark Patel,VP of Sourcing,배터리,mark.patel@vertexgmbh.net,2025-07-25,B,4205330,기존 거래처 복귀
+299,Titan International,독일,Diana Thomas,Buyer,배터리,diana.thoma@titaninter.com,2025-11-24,C,547959,
+300,Solaris International,독일,James Kim,Owner,산업용 센서,james.kim@solarisint.com,2025-05-01,신규,3373697,
+301,Swift Pty Ltd,스페인,David Mendes,Head of Procurement,의료기기,david.mende@swiftptylt.com,2025-10-12,VIP,637869,에이전트 소개
+302,Summit Corp.,인도,Diana Davis,Managing Director,디스플레이,diana.davis@summitcorp.co,2025-06-25,B,1835087,에이전트 소개
+303,Sigma B.V.,영국,Steve Brown,CEO,식품가공기계,steve.brown@sigmabv.co,2026-02-19,B,1508268,
+304,Stellar Pte Ltd,호주,Paul Davis,VP of Sourcing,디스플레이,paul.davis@stellarpte.com,2025-12-03,B,3980234,기존 거래처 복귀
+305,Pioneer B.V.,멕시코,Frank Patel,Director,화장품,frank.patel@pioneerbv.com,2025-05-13,B,3301069,신규 접촉
+306,Omega Pte Ltd,아르헨티나,David Hassan,GM,자동차 부품,david.hassa@omegaptelt.net,2026-01-19,VIP,3688990,LinkedIn 발굴
+307,"Vertex Co., Ltd",미국,Nadia Smith,Owner,배터리,nadia.smith@vertexcolt.co,2025-11-24,C,1917214,LinkedIn 발굴
+308,Beta Trading Co.,프랑스,Priya Johnson,CEO,섬유/원단,priya.johns@betatradin.net,2025-12-01,신규,1017251,
+309,Horizon International,UAE,Yuki Williams,Director,LED 조명,yuki.willi@horizonint.co,2025-11-28,B,896222,전시회 명함
+310,Beta B.V.,미국,Elena Patel,Managing Director,플라스틱 부품,elena.patel@betabv.net,2025-11-14,B,3923590,
+311,Nexus Industries,스페인,Elena Lee,Purchasing Manager,산업용 센서,elena.lee@nexusindus.net,2025-02-19,D,451624,에이전트 소개
+312,Meridian Industries,베트남,Nadia Lewis,GM,의료기기,nadia.lewis@meridianin.com,2025-05-04,C,2777286,LinkedIn 발굴
+313,Beta Group,베트남,Tom Garcia,Managing Director,공구세트,tom.garci@betagroup.co,2025-04-21,C,2004544,에이전트 소개
+314,Pacific Partners,태국,Raj Richardson,Head of Procurement,화학원료,raj.richa@pacificpar.net,2026-02-19,D,2136993,기존 거래처 복귀
+315,Alpha GmbH,일본,Ahmed Williams,Director,산업용 센서,ahmed.willi@alphagmbh.com,2025-11-11,A,1570562,웹사이트 문의
+316,Phoenix S.A.,남아프리카,David Walker,Owner,산업용 센서,david.walke@phoenixsa.net,2025-12-28,VIP,3860511,
+317,Zenith Industries,UAE,John Lee,Managing Director,스마트 가전,john.lee@zenithindu.com,2025-01-02,B,3929274,기존 거래처 복귀
+318,Summit Partners,인도네시아,Maria Allen,CEO,포장재,maria.allen@summitpart.co,2026-02-22,B,3459708,
+319,Titan Commerce Inc.,호주,Tom Harris,GM,배터리,tom.harri@titancomme.com,2025-07-26,VIP,3244185,
+320,Phoenix International,폴란드,Mark Smith,CEO,섬유/원단,mark.smith@phoenixint.com,2026-03-13,C,4960680,전시회 명함
+321,Pacific Group,베트남,Raj Thomas,CEO,디스플레이,raj.thoma@pacificgro.com,2025-10-23,C,3375526,연간 계약 검토 중
+322,Vertex Imports Ltd.,사우디아라비아,David Müller,Sourcing Lead,IT장비,david.mülle@verteximpo.net,2025-07-07,C,1747205,에이전트 소개
+323,Elite S.A.,미국,John Garcia,Owner,금속 가공품,john.garci@elitesa.net,2026-01-31,A,3847886,에이전트 소개
+324,Solaris International,터키,Sandra Young,Managing Director,포장재,sandra.young@solarisint.net,2025-12-10,A,1932518,신규 접촉
+325,Omega S.A.,멕시코,Sophie Lewis,Sourcing Lead,공구세트,sophie.lewis@omegasa.co,2025-04-19,B,1925729,기존 거래처 복귀
+326,Solaris S.A.,남아프리카,Nadia Richardson,GM,포장재,nadia.richa@solarissa.net,2025-01-09,C,2919781,LinkedIn 발굴
+327,Omega Partners,호주,David Richardson,Owner,IT장비,david.richa@omegapartn.net,2026-01-18,C,531472,에이전트 소개
+328,Prime Industries,멕시코,Lisa Müller,Purchasing Manager,플라스틱 부품,lisa.mülle@primeindus.net,2025-12-31,B,3089624,기존 거래처 복귀
+329,Nexus Pte Ltd,터키,Peter Kim,Head of Procurement,화학원료,peter.kim@nexusptelt.co,2025-03-22,VIP,1174920,기존 거래처 복귀
+330,Phoenix GmbH,미국,Elena Walker,GM,반도체 부품,elena.walke@phoenixgmb.net,2025-09-28,C,2773388,
+331,Vertex B.V.,인도네시아,Raj Thomas,Sourcing Lead,태양광 패널,raj.thoma@vertexbv.co,2026-02-17,C,1248111,
+332,Pinnacle International,스페인,Kevin Müller,Sourcing Lead,플라스틱 부품,kevin.mülle@pinnaclein.co,2025-01-12,B,2988079,LinkedIn 발굴
+333,Global Trading Co.,베트남,Nadia Müller,Director,의료기기,nadia.mülle@globaltrad.co,2026-03-01,B,3219123,신규 접촉
+334,Titan GmbH,스페인,Chris Johnson,Managing Director,의료기기,chris.johns@titangmbh.com,2025-07-23,C,1276566,신규 접촉
+335,Prime B.V.,폴란드,Sandra Allen,CEO,건축자재,sandra.allen@primebv.com,2025-01-14,A,748953,
+336,Nexus Trading Co.,인도네시아,Mark Mendes,GM,LED 조명,mark.mende@nexustradi.com,2025-12-07,B,2803673,연간 계약 검토 중
+337,Legacy Pte Ltd,인도,Kevin Harris,CEO,배터리,kevin.harri@legacyptel.net,2025-12-26,B,261901,에이전트 소개
+338,Vertex S.A.,베트남,Raj Walker,Managing Director,의료기기,raj.walke@vertexsa.co,2025-04-25,D,1898382,기존 거래처 복귀
+339,Summit Pty Ltd,인도,Kevin Garcia,Head of Procurement,건축자재,kevin.garci@summitptyl.net,2026-02-28,A,1467817,에이전트 소개
+340,Aurora Group,캐나다,Robert Anderson,CEO,배터리,robert.ander@auroragrou.net,2025-07-06,VIP,1948934,에이전트 소개
+341,Beta LLC,사우디아라비아,Priya Jackson,Purchasing Manager,화학원료,priya.jacks@betallc.co,2025-10-26,VIP,828726,전시회 명함
+342,"Legacy Co., Ltd",인도네시아,Anna White,Managing Director,포장재,anna.white@legacycolt.co,2025-02-02,A,3533233,
+343,Omega Commerce Inc.,이탈리아,Raj Harris,VP of Sourcing,자동차 부품,raj.harri@omegacomme.net,2025-12-23,B,480595,에이전트 소개
+344,Apex GmbH,미국,Nadia Brown,CEO,의료기기,nadia.brown@apexgmbh.net,2025-01-02,B,2480862,신규 접촉
+345,Alpha Group,베트남,David Wilson,GM,건축자재,david.wilso@alphagroup.net,2025-05-18,A,977666,
+346,Zenith Pty Ltd,스페인,Diana Lee,Owner,화학원료,diana.lee@zenithptyl.com,2026-01-22,신규,3756597,웹사이트 문의
+347,Prime Partners,브라질,Sophie Williams,Owner,전자부품,sophie.willi@primepartn.co,2025-08-16,D,4856090,웹사이트 문의
+348,Swift LLC,호주,Steve Walker,VP of Sourcing,태양광 패널,steve.walke@swiftllc.net,2025-06-04,C,297220,
+349,Stellar GmbH,캐나다,Kevin Jones,Managing Director,전자부품,kevin.jones@stellargmb.net,2025-12-21,B,3843687,
+350,Solaris Industries,네덜란드,Fatima Miller,CEO,스마트 가전,fatima.mille@solarisind.co,2025-02-26,B,4512458,전시회 명함
+351,Meridian GmbH,베트남,Ahmed Williams,Owner,디스플레이,ahmed.willi@meridiangm.com,2025-07-02,A,4491394,
+352,"Summit Co., Ltd",싱가포르,James Allen,Purchasing Manager,전자부품,james.allen@summitcolt.co,2025-10-15,C,4992133,웹사이트 문의
+353,Titan Pte Ltd,프랑스,Lisa Müller,Sourcing Lead,섬유/원단,lisa.mülle@titanptelt.com,2025-12-12,C,1848570,에이전트 소개
+354,Vertex Group,네덜란드,Sandra Taylor,GM,LED 조명,sandra.taylo@vertexgrou.co,2025-01-07,B,1828015,기존 거래처 복귀
+355,Crest Corp.,인도,Tom Martin,Managing Director,디스플레이,tom.marti@crestcorp.com,2025-02-21,A,2229977,연간 계약 검토 중
+356,Phoenix Industries,아르헨티나,Paul Walker,VP of Sourcing,의료기기,paul.walke@phoenixind.com,2025-01-18,A,1722533,
+357,Swift International,멕시코,Mark Hassan,Owner,건축자재,mark.hassa@swiftinter.net,2025-06-13,A,86248,
+358,Stellar Partners,터키,Diana White,Head of Procurement,건축자재,diana.white@stellarpar.net,2025-08-01,C,325267,연간 계약 검토 중
+359,Nexus B.V.,캐나다,Lisa Kim,Purchasing Manager,스마트 가전,lisa.kim@nexusbv.co,2025-05-09,A,2019621,LinkedIn 발굴
+360,Noble Pty Ltd,사우디아라비아,Michael Patel,Head of Procurement,반도체 부품,michael.patel@nobleptylt.com,2025-09-10,VIP,523930,LinkedIn 발굴
+361,Pioneer Imports Ltd.,스페인,Peter White,VP of Sourcing,화장품,peter.white@pioneerimp.net,2025-01-15,B,3144281,웹사이트 문의
+362,Summit S.A.,멕시코,Elena Smith,Director,IT장비,elena.smith@summitsa.co,2025-09-14,VIP,4221794,기존 거래처 복귀
+363,Pinnacle Industries,인도네시아,Sandra Martin,VP of Sourcing,스마트 가전,sandra.marti@pinnaclein.co,2025-10-05,VIP,1120741,연간 계약 검토 중
+364,Apex LLC,태국,Fatima Jones,Head of Procurement,건축자재,fatima.jones@apexllc.co,2026-01-25,B,463038,전시회 명함
+365,Summit Corp.,프랑스,Paul Richardson,VP of Sourcing,LED 조명,paul.richa@summitcorp.co,2025-05-04,C,1246308,
+366,Summit LLC,인도,Priya Müller,VP of Sourcing,플라스틱 부품,priya.mülle@summitllc.co,2025-02-27,B,2434829,
+367,Pacific Partners,캐나다,Carlos Jones,Managing Director,건축자재,carlos.jones@pacificpar.com,2025-02-06,A,4522341,LinkedIn 발굴
+368,Pioneer S.A.,남아프리카,John Park,Purchasing Manager,포장재,john.park@pioneersa.co,2025-01-03,C,2608848,
+369,"Elite Co., Ltd",인도,Kevin Wilson,Head of Procurement,플라스틱 부품,kevin.wilso@elitecoltd.com,2026-03-13,C,2460150,웹사이트 문의
+370,Summit Commerce Inc.,싱가포르,Michael Jackson,Buyer,화장품,michael.jacks@summitcomm.co,2025-12-01,VIP,2242977,신규 접촉
+371,"Apex Co., Ltd",중국,Michael Brown,Director,포장재,michael.brown@apexcoltd.co,2026-03-13,B,2141505,
+372,Phoenix Partners,터키,Ahmed Lee,GM,금속 가공품,ahmed.lee@phoenixpar.net,2025-12-13,신규,4871002,신규 접촉
+373,Zenith Pty Ltd,UAE,Sophie Hall,Director,식품가공기계,sophie.hall@zenithptyl.co,2025-07-26,C,4761825,
+374,Crest Pty Ltd,독일,Chris Robinson,GM,식품가공기계,chris.robin@crestptylt.net,2025-04-17,B,3296022,연간 계약 검토 중
+375,Sigma LLC,미국,David Jones,Director,의료기기,david.jones@sigmallc.net,2025-09-17,신규,1621844,웹사이트 문의
+376,Elite Partners,이탈리아,Diana Kim,Buyer,LED 조명,diana.kim@elitepartn.co,2025-02-28,VIP,46413,전시회 명함
+377,Zenith GmbH,멕시코,Sandra Kim,Purchasing Manager,공구세트,sandra.kim@zenithgmbh.com,2026-01-02,B,4069384,
+378,Noble International,터키,Mark Jones,Owner,반도체 부품,mark.jones@nobleinter.net,2025-10-15,C,2055161,전시회 명함
+379,Vertex International,이탈리아,Mark Lewis,GM,자동차 부품,mark.lewis@vertexinte.co,2026-02-05,B,1084210,기존 거래처 복귀
+380,Sigma Trading Co.,태국,Kevin Hassan,Director,화학원료,kevin.hassa@sigmatradi.net,2026-01-10,B,4831121,전시회 명함
+381,Legacy Imports Ltd.,독일,Sandra Müller,Sourcing Lead,식품가공기계,sandra.mülle@legacyimpo.com,2025-12-17,B,4625421,에이전트 소개
+382,Legacy Imports Ltd.,독일,Diana Hall,VP of Sourcing,배터리,diana.hall@legacyimpo.co,2025-04-28,A,279946,기존 거래처 복귀
+383,Global Commerce Inc.,이탈리아,Ali Allen,Director,스마트 가전,ali.allen@globalcomm.net,2025-11-05,B,1039452,전시회 명함
+384,Phoenix Group,태국,Frank Thomas,GM,섬유/원단,frank.thoma@phoenixgro.co,2025-01-28,D,2770511,신규 접촉
+385,Stellar Pty Ltd,태국,Maria Robinson,CEO,LED 조명,maria.robin@stellarpty.net,2025-08-14,C,2239412,에이전트 소개
+386,Meridian Commerce Inc.,스페인,Kevin Patel,VP of Sourcing,화학원료,kevin.patel@meridianco.net,2025-03-09,B,3094908,
+387,Stellar Imports Ltd.,말레이시아,Steve Lewis,Managing Director,공구세트,steve.lewis@stellarimp.co,2026-02-16,B,3339495,에이전트 소개
+388,Sigma International,브라질,Raj Smith,Purchasing Manager,산업용 센서,raj.smith@sigmainter.com,2025-12-26,C,4504826,
+389,Pinnacle Commerce Inc.,네덜란드,Frank Park,Purchasing Manager,금속 가공품,frank.park@pinnacleco.net,2025-04-28,A,3758727,신규 접촉
+390,Pioneer B.V.,캐나다,Michael Johnson,VP of Sourcing,LED 조명,michael.johns@pioneerbv.co,2025-03-28,C,1223465,
+391,Pacific B.V.,남아프리카,Ali Park,Purchasing Manager,플라스틱 부품,ali.park@pacificbv.co,2025-12-12,A,1823830,전시회 명함
+392,Omega Trading Co.,베트남,Maria Hassan,Buyer,자동차 부품,maria.hassa@omegatradi.com,2025-08-06,A,945512,웹사이트 문의
+393,Horizon International,싱가포르,Anna Thomas,VP of Sourcing,금속 가공품,anna.thoma@horizonint.com,2025-04-02,C,4180351,신규 접촉
+394,Vanguard Industries,아르헨티나,Michael Patel,Purchasing Manager,공구세트,michael.patel@vanguardin.co,2025-03-22,C,1545250,전시회 명함
+395,Vanguard B.V.,독일,Anna Lewis,CEO,자동차 부품,anna.lewis@vanguardbv.co,2026-03-09,D,4349707,웹사이트 문의
+396,Apex Commerce Inc.,이탈리아,Diana Brown,Buyer,건축자재,diana.brown@apexcommer.co,2025-11-01,B,2064021,전시회 명함
+397,Noble Pte Ltd,남아프리카,Frank Williams,Sourcing Lead,스마트 가전,frank.willi@nobleptelt.com,2025-03-02,D,832293,연간 계약 검토 중
+398,Prime Partners,인도네시아,Ali Martin,Sourcing Lead,의료기기,ali.marti@primepartn.co,2025-04-12,B,676727,
+399,Omega Industries,영국,Sophie Anderson,Managing Director,금속 가공품,sophie.ander@omegaindus.com,2025-09-23,신규,3656413,LinkedIn 발굴
+400,Legacy B.V.,태국,Sophie Thomas,Purchasing Manager,식품가공기계,sophie.thoma@legacybv.net,2025-06-30,C,2982686,웹사이트 문의
+401,Vertex Pte Ltd,터키,Diana Kim,Owner,포장재,diana.kim@vertexptel.com,2025-12-15,VIP,2137530,LinkedIn 발굴
+402,"Pacific Co., Ltd",프랑스,Elena White,GM,포장재,elena.white@pacificcol.net,2025-11-22,A,1222883,웹사이트 문의
+403,Global GmbH,UAE,Wei Thomas,CEO,화장품,wei.thoma@globalgmbh.net,2025-02-04,B,4001328,연간 계약 검토 중
+404,Eagle Partners,UAE,Steve Brown,Sourcing Lead,LED 조명,steve.brown@eaglepartn.net,2025-04-18,신규,2765701,에이전트 소개
+405,Pacific Partners,일본,Carlos Wilson,GM,화학원료,carlos.wilso@pacificpar.com,2025-01-08,B,3832517,에이전트 소개
+406,Horizon Group,독일,Kevin Davis,Head of Procurement,전자부품,kevin.davis@horizongro.co,2025-07-01,B,1148124,전시회 명함
+407,Crest LLC,터키,Kevin Patel,Purchasing Manager,자동차 부품,kevin.patel@crestllc.co,2025-06-24,A,1508561,웹사이트 문의
+408,Meridian Imports Ltd.,프랑스,Sandra Lee,GM,건축자재,sandra.lee@meridianim.net,2025-06-03,B,4878205,신규 접촉
+409,"Global Co., Ltd",말레이시아,Wei Brown,VP of Sourcing,배터리,wei.brown@globalcolt.co,2025-03-09,B,1032642,
+410,Noble Partners,스페인,Yuki Miller,GM,플라스틱 부품,yuki.mille@noblepartn.co,2026-02-25,C,804880,
+411,Noble Commerce Inc.,아르헨티나,Mark Müller,Purchasing Manager,전자부품,mark.mülle@noblecomme.net,2025-03-13,C,1447072,기존 거래처 복귀
+412,"Delta Co., Ltd",폴란드,Lisa Kim,Purchasing Manager,반도체 부품,lisa.kim@deltacoltd.net,2026-02-16,C,39583,에이전트 소개
+413,Global B.V.,캐나다,Ahmed Smith,Buyer,식품가공기계,ahmed.smith@globalbv.com,2025-11-28,신규,1555607,LinkedIn 발굴
+414,Delta Industries,태국,Elena Miller,VP of Sourcing,식품가공기계,elena.mille@deltaindus.net,2025-01-31,C,925285,웹사이트 문의
+415,Elite S.A.,이탈리아,Chris Anderson,GM,배터리,chris.ander@elitesa.co,2025-01-02,B,3216239,
+416,Sigma International,프랑스,Peter Hall,Sourcing Lead,플라스틱 부품,peter.hall@sigmainter.co,2025-04-17,A,3096235,
+417,Eagle B.V.,일본,John Martin,Sourcing Lead,자동차 부품,john.marti@eaglebv.com,2025-06-30,A,2052934,신규 접촉
+418,Phoenix GmbH,아르헨티나,Sandra Allen,Head of Procurement,전자부품,sandra.allen@phoenixgmb.net,2025-01-14,C,3135378,에이전트 소개
+419,Aurora B.V.,인도,Yuki Jackson,Director,자동차 부품,yuki.jacks@aurorabv.co,2025-01-24,D,3276154,기존 거래처 복귀
+420,Beta GmbH,일본,Robert Patel,CEO,의료기기,robert.patel@betagmbh.net,2025-01-16,A,2686931,연간 계약 검토 중
+421,"Stellar Co., Ltd",영국,Robert Lee,GM,금속 가공품,robert.lee@stellarcol.com,2025-07-15,B,1509352,
+422,Alpha International,아르헨티나,Sarah Garcia,Director,스마트 가전,sarah.garci@alphainter.com,2025-04-13,B,3204311,전시회 명함
+423,Global Pte Ltd,베트남,Peter Robinson,Sourcing Lead,배터리,peter.robin@globalptel.com,2025-07-01,A,3986985,
+424,"Eagle Co., Ltd",일본,Steve Kim,GM,반도체 부품,steve.kim@eaglecoltd.net,2025-09-29,A,1465619,전시회 명함
+425,Vertex Industries,중국,Carlos Patel,Owner,전자부품,carlos.patel@vertexindu.net,2025-02-08,신규,2706053,연간 계약 검토 중
+426,Vanguard LLC,스페인,Tom Young,VP of Sourcing,태양광 패널,tom.young@vanguardll.com,2025-05-27,B,3543065,LinkedIn 발굴
+427,Noble LLC,태국,Tom Anderson,Head of Procurement,섬유/원단,tom.ander@noblellc.com,2025-07-26,신규,2885924,에이전트 소개
+428,"Global Co., Ltd",독일,Sophie Davis,Head of Procurement,식품가공기계,sophie.davis@globalcolt.net,2025-10-07,B,3384526,기존 거래처 복귀
+429,Legacy Trading Co.,말레이시아,Ahmed Brown,VP of Sourcing,반도체 부품,ahmed.brown@legacytrad.co,2025-10-25,C,3198438,
+430,Beta Trading Co.,베트남,David Anderson,Director,화장품,david.ander@betatradin.net,2025-05-02,VIP,4062182,기존 거래처 복귀
+431,Swift Trading Co.,브라질,James Lewis,Sourcing Lead,화학원료,james.lewis@swifttradi.com,2025-09-27,A,231923,LinkedIn 발굴
+432,Vertex LLC,이탈리아,Sarah Smith,Sourcing Lead,화장품,sarah.smith@vertexllc.co,2025-06-26,C,2291867,웹사이트 문의
+433,Prime Pte Ltd,남아프리카,Fatima Walker,Owner,전자부품,fatima.walke@primeptelt.com,2025-10-01,신규,4436094,웹사이트 문의
+434,Eagle Trading Co.,아르헨티나,Paul Allen,Managing Director,금속 가공품,paul.allen@eagletradi.co,2025-10-14,VIP,4015138,
+435,Titan Commerce Inc.,네덜란드,Fatima Wilson,Director,배터리,fatima.wilso@titancomme.net,2025-02-27,B,3649008,
+436,Swift Pte Ltd,싱가포르,Elena Martin,Owner,스마트 가전,elena.marti@swiftptelt.co,2025-07-29,C,538219,기존 거래처 복귀
+437,Meridian Imports Ltd.,독일,Raj Harris,Sourcing Lead,섬유/원단,raj.harri@meridianim.net,2025-06-23,A,905248,기존 거래처 복귀
+438,Eagle International,중국,Wei Smith,Director,식품가공기계,wei.smith@eagleinter.net,2025-10-10,D,951048,
+439,Vanguard GmbH,인도네시아,Elena Smith,Head of Procurement,자동차 부품,elena.smith@vanguardgm.co,2025-11-02,B,189475,웹사이트 문의
+440,Apex Industries,말레이시아,Sophie Harris,Sourcing Lead,금속 가공품,sophie.harri@apexindust.co,2025-12-27,B,2500460,신규 접촉
+441,Summit Imports Ltd.,캐나다,Sandra Wilson,VP of Sourcing,섬유/원단,sandra.wilso@summitimpo.co,2025-02-21,B,1022860,
+442,Nexus GmbH,중국,Wei Allen,Owner,플라스틱 부품,wei.allen@nexusgmbh.net,2025-08-30,A,2976108,웹사이트 문의
+443,Meridian S.A.,터키,Nadia Kim,Buyer,자동차 부품,nadia.kim@meridiansa.co,2025-03-17,B,1803351,
+444,Pacific Trading Co.,사우디아라비아,Sophie Lewis,Buyer,플라스틱 부품,sophie.lewis@pacifictra.net,2025-12-15,A,524324,
+445,Meridian Pte Ltd,아르헨티나,Fatima Müller,VP of Sourcing,플라스틱 부품,fatima.mülle@meridianpt.net,2025-12-18,C,1702375,전시회 명함
+446,Legacy Trading Co.,멕시코,Priya Williams,Head of Procurement,포장재,priya.willi@legacytrad.com,2025-08-25,B,1288013,에이전트 소개
+447,Prime GmbH,사우디아라비아,Maria Jackson,Director,LED 조명,maria.jacks@primegmbh.com,2025-07-23,B,1932120,
+448,Prime Pte Ltd,네덜란드,Sophie Williams,VP of Sourcing,금속 가공품,sophie.willi@primeptelt.com,2025-03-30,B,1498852,전시회 명함
+449,Delta Imports Ltd.,브라질,Tom Garcia,VP of Sourcing,화학원료,tom.garci@deltaimpor.co,2025-01-27,C,4097415,
+450,Prime International,말레이시아,Raj Hall,GM,금속 가공품,raj.hall@primeinter.com,2025-11-05,A,3099483,전시회 명함
+451,Delta LLC,인도,Anna Wilson,Sourcing Lead,배터리,anna.wilso@deltallc.co,2025-10-31,B,319110,기존 거래처 복귀
+452,Swift B.V.,멕시코,Carlos Jones,VP of Sourcing,화학원료,carlos.jones@swiftbv.net,2025-06-16,B,538322,기존 거래처 복귀
+453,Nexus Imports Ltd.,사우디아라비아,Fatima Garcia,GM,태양광 패널,fatima.garci@nexusimpor.com,2026-01-17,C,1073004,
+454,Vanguard Group,독일,Kevin Miller,GM,IT장비,kevin.mille@vanguardgr.net,2025-10-23,D,2554062,연간 계약 검토 중
+455,Meridian Corp.,태국,Elena Wilson,Owner,반도체 부품,elena.wilso@meridianco.co,2025-09-08,D,2261664,웹사이트 문의
+456,Vanguard Group,베트남,Robert Richardson,GM,자동차 부품,robert.richa@vanguardgr.co,2025-06-09,C,493535,전시회 명함
+457,Phoenix Imports Ltd.,이탈리아,Chris Martin,Director,플라스틱 부품,chris.marti@phoeniximp.co,2025-02-25,신규,3706588,기존 거래처 복귀
+458,Pioneer Group,스페인,Maria Park,VP of Sourcing,전자부품,maria.park@pioneergro.net,2025-07-17,A,221228,신규 접촉
+459,Premier Corp.,말레이시아,Sarah Mendes,Head of Procurement,반도체 부품,sarah.mende@premiercor.co,2026-03-10,D,1785250,신규 접촉
+460,Legacy Imports Ltd.,폴란드,Wei Hall,Purchasing Manager,배터리,wei.hall@legacyimpo.co,2025-02-20,D,1094004,연간 계약 검토 중
+461,Meridian S.A.,미국,Priya Lewis,VP of Sourcing,배터리,priya.lewis@meridiansa.com,2026-03-15,C,4185328,
+462,Nexus Trading Co.,멕시코,Maria Harris,VP of Sourcing,전자부품,maria.harri@nexustradi.co,2025-12-14,A,2783028,
+463,Horizon Pte Ltd,아르헨티나,Priya Williams,Director,공구세트,priya.willi@horizonpte.co,2025-09-21,D,2342557,신규 접촉
+464,Stellar Group,일본,Priya Young,Buyer,IT장비,priya.young@stellargro.net,2025-04-08,VIP,870867,
+465,Titan International,독일,Nadia Robinson,Director,산업용 센서,nadia.robin@titaninter.net,2025-12-28,신규,2832647,기존 거래처 복귀
+466,Nexus Industries,일본,Fatima Brown,VP of Sourcing,자동차 부품,fatima.brown@nexusindus.com,2026-03-11,VIP,1370690,에이전트 소개
+467,Vanguard Group,이탈리아,Lisa Williams,Owner,IT장비,lisa.willi@vanguardgr.net,2025-09-30,C,892574,에이전트 소개
+468,Omega S.A.,스페인,James Johnson,CEO,자동차 부품,james.johns@omegasa.com,2025-04-30,B,1731240,연간 계약 검토 중
+469,Meridian International,중국,Michael Park,Managing Director,배터리,michael.park@meridianin.com,2025-01-27,B,1842994,
+470,Sigma Trading Co.,미국,Ali Brown,Purchasing Manager,의료기기,ali.brown@sigmatradi.net,2025-01-24,B,3665276,연간 계약 검토 중
+471,Sigma Industries,중국,Kevin Allen,Managing Director,태양광 패널,kevin.allen@sigmaindus.net,2025-01-29,A,3733976,
+472,Nexus International,중국,Steve Lewis,GM,포장재,steve.lewis@nexusinter.com,2026-02-26,B,60279,웹사이트 문의
+473,Solaris Industries,사우디아라비아,Ahmed Smith,Director,배터리,ahmed.smith@solarisind.net,2025-04-25,B,1077530,에이전트 소개
+474,Apex GmbH,일본,Diana Brown,Buyer,공구세트,diana.brown@apexgmbh.co,2025-01-26,D,1041976,
+475,Noble International,남아프리카,Raj Thomas,CEO,건축자재,raj.thoma@nobleinter.net,2025-02-02,C,4738180,연간 계약 검토 중
+476,Summit International,일본,James Martin,GM,배터리,james.marti@summitinte.net,2025-08-02,A,150816,
+477,Alpha S.A.,UAE,Michael Park,GM,자동차 부품,michael.park@alphasa.co,2025-10-27,B,3817158,
+478,Meridian Trading Co.,멕시코,Fatima Davis,Sourcing Lead,건축자재,fatima.davis@meridiantr.com,2026-03-04,C,1841906,전시회 명함
+479,Beta International,아르헨티나,Robert Mendes,Sourcing Lead,전자부품,robert.mende@betaintern.net,2025-03-11,B,2325927,LinkedIn 발굴
+480,"Stellar Co., Ltd",캐나다,Nadia Allen,Owner,금속 가공품,nadia.allen@stellarcol.net,2025-10-10,A,4812250,웹사이트 문의
+481,Solaris S.A.,이탈리아,Kevin Park,Buyer,전자부품,kevin.park@solarissa.com,2025-02-11,C,4056007,연간 계약 검토 중
+482,Noble Partners,말레이시아,Mark Richardson,Sourcing Lead,산업용 센서,mark.richa@noblepartn.co,2026-02-09,A,4809835,기존 거래처 복귀
+483,Summit Pty Ltd,말레이시아,John Hall,Purchasing Manager,자동차 부품,john.hall@summitptyl.co,2025-03-03,D,695140,LinkedIn 발굴
+484,Pacific LLC,일본,Sarah Park,Purchasing Manager,전자부품,sarah.park@pacificllc.co,2025-10-11,A,2348326,기존 거래처 복귀
+485,Titan Pty Ltd,이탈리아,Lisa Thomas,VP of Sourcing,IT장비,lisa.thoma@titanptylt.com,2025-06-27,C,834362,
+486,Nexus Commerce Inc.,독일,Lisa Richardson,Managing Director,의료기기,lisa.richa@nexuscomme.com,2025-07-29,D,1762847,에이전트 소개
+487,Alpha Partners,미국,Carlos Mendes,Head of Procurement,자동차 부품,carlos.mende@alphapartn.com,2025-11-28,VIP,2974162,기존 거래처 복귀
+488,Premier S.A.,캐나다,Elena Martin,Managing Director,식품가공기계,elena.marti@premiersa.co,2026-01-08,신규,4741636,신규 접촉
+489,Elite Corp.,남아프리카,David Robinson,CEO,화학원료,david.robin@elitecorp.co,2025-06-27,A,4699395,기존 거래처 복귀
+490,Vertex Pty Ltd,독일,James Kim,Purchasing Manager,산업용 센서,james.kim@vertexptyl.net,2025-10-26,신규,2108219,연간 계약 검토 중
+491,"Elite Co., Ltd",터키,Tom Lee,Sourcing Lead,식품가공기계,tom.lee@elitecoltd.com,2025-04-07,B,38931,
+492,Eagle Industries,폴란드,Kevin White,GM,금속 가공품,kevin.white@eagleindus.com,2025-06-15,A,3211449,기존 거래처 복귀
+493,Apex Pty Ltd,싱가포르,Lisa Brown,CEO,LED 조명,lisa.brown@apexptyltd.com,2025-05-05,B,1014466,LinkedIn 발굴
+494,Vertex GmbH,베트남,Chris Allen,GM,화학원료,chris.allen@vertexgmbh.co,2025-01-19,A,4708268,웹사이트 문의
+495,Stellar Imports Ltd.,네덜란드,Kevin Martin,Owner,화장품,kevin.marti@stellarimp.net,2025-05-31,VIP,4851053,LinkedIn 발굴
+496,Pinnacle International,프랑스,Yuki Patel,Purchasing Manager,섬유/원단,yuki.patel@pinnaclein.co,2025-12-16,B,1733682,
+497,Global Commerce Inc.,스페인,Carlos Jackson,Director,플라스틱 부품,carlos.jacks@globalcomm.co,2025-11-26,신규,4060154,에이전트 소개
+498,Stellar GmbH,말레이시아,Kevin Park,Managing Director,IT장비,kevin.park@stellargmb.co,2025-05-22,A,4941123,신규 접촉
+499,"Solaris Co., Ltd",아르헨티나,Kevin Kim,Owner,태양광 패널,kevin.kim@solariscol.com,2025-07-10,C,4164344,웹사이트 문의
+500,Summit GmbH,인도네시아,Ali Johnson,Buyer,금속 가공품,ali.johns@summitgmbh.co,2025-03-22,C,3710231,
